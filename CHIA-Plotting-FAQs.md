@@ -1,4 +1,6 @@
-This FAQ is a best guess.  It assumes you are on the latest version.
+This FAQ is a best guess - I am a humble CHIA farmer asking questions in the keybase threads, just like you!
+
+All answers assume you are on the latest version.
 
 - [Should I plot anything other than a K32?](#should-i-plot-anything-other-than-a-k32)
 - [Does adding more RAM or Threads to the plot speed it up?](#Does-adding-more-RAM-or-Threads-to-the-plot-speed-it-up)
