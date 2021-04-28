@@ -9,17 +9,17 @@ This FAQ is a best guess.  It assumes you are on the latest version.
 
 ## Should I plot anything other than a K32?
 
-No.  While a K33 wins 2x as often as a K32, it is at least 2x harder to plot, and any halting during plotting hurts 2x more.
+**No.**  While a K33 wins 2x as often as a K32, it is at least 2x harder to plot, and any halting during plotting hurts 2x more.
 UNKNOWN if it is significantly more than 2x harder.
 
 ## Does adding more RAM or Threads to the plot speed it up?
 
-No.  It used to, but as of the latest version, the defaults in the GUI are as fast as you get.  Adding more threads or more RAM has marginal effect.
+**No.**  It used to, but as of the latest version, the defaults in the GUI are as fast as you get.  Adding more threads or more RAM has marginal effect.
 
 ## What does the 2nd Temp directory do and when should I use it?
 
-UNKNOWN: All we know is that it does phases 3 and 4 in a different folder.  It is unknown if the copy step from 2 to 3 would have to happen anyway.  The official docs say it might be useful if you have limited VERY fast storage, and more MEDIUM fast storage, and do Phases 1 and 2 on the VERY fast, and free up space by doing 3 and 4 on the MEDIUM fast.
+**UNKNOWN**: All we know is that it does phases 3 and 4 in a different folder.  It is unknown if the copy step from 2 to 3 would have to happen anyway.  The official docs say it might be useful if you have limited VERY fast storage, and more MEDIUM fast storage, and do Phases 1 and 2 on the VERY fast, and free up space by doing 3 and 4 on the MEDIUM fast.
 
 ## Should I ever set the 2nd TEMP directory to the destination?
 
-UNKNOWN: We don't know if Phase 3 and 4's actions are more spinning rust friendly - "go through a big file and fill in the blanks" vs the heavy seek-time dependent actions of Phases 1 and 2.
+**UNKNOWN**: We don't know if Phase 3 and 4's actions are more spinning rust friendly - "go through a big file and fill in the blanks" vs the heavy seek-time dependent actions of Phases 1 and 2.
