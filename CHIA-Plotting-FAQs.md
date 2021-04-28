@@ -31,9 +31,9 @@ UNKNOWN if it is significantly more than 2x harder.
 
 ## What does the 2nd Temp directory do and when should I use it?
 
-**UNKNOWN**: All we know is that it does phases 3 and 4 in a different folder.  It is unknown if the copy step from 2 to 3 would have to happen anyway.  The official docs say it might be useful if you have limited VERY fast storage, and more MEDIUM fast storage, and do Phases 1 and 2 on the VERY fast, and free up space by doing 3 and 4 on the MEDIUM fast.
+**UNKNOWN**: All we know is that it does phases 3 and 4 in a different folder.  It is unknown if the copy step from 2 to 3 would have to happen anyway.  (The official docs say it might be useful if you have limited VERY fast storage, and more MEDIUM fast storage, and do Phases 1 and 2 on the VERY fast, and free up space by doing 3 and 4 on the MEDIUM fast, but that is advanced stuff)
 
-## Should I ever set the 2nd TEMP directory to the destination?
+## Should I ever set the 2nd TEMP directory to the **destination**?
 
 **UNKNOWN**: We don't know if Phase 3 and 4's actions are more spinning rust friendly - "go through a big file and fill in the blanks" vs the heavy seek-time dependent actions of Phases 1 and 2.
 
@@ -47,7 +47,7 @@ _Check you out with all your RAM, fancy._  **Slightly**: on a system where plott
 
 ## How do I plot more faster?
 
-Stop thinking about hours/plot, only worry about plots/day.  Let's say you have a 1TB SSD.  Great!  You want to do this three times:
+Stop thinking about hours/plot, only worry about plots/day.  Let's say you have a 1TB SSD, and got the last 14tb USB3 drive from Best Buy.  Great!  You want to do this three times:
 
 * `Plot Count`: 10
 * `Add Plot To Queue`
