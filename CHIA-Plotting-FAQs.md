@@ -4,6 +4,7 @@ This FAQ is a best guess.  It assumes you are on the latest version.
 - [Does adding more RAM or Threads to the plot speed it up?](#Does-adding-more-RAM-or-Threads-to-the-plot-speed-it-up)
 - [What does the 2nd Temp directory do and when should I use it?](#What-does-the-2nd-Temp-directory-do-and-when-should-I-use-it)
 - [Should I ever set the 2nd TEMP directory to the destination?](#Should-I-ever-set-the-2nd-TEMP-directory-to-the-destination)
+- [Is plotting to a RAM disk a good idea?](#Is-plotting-to-a-RAM-disk-a-good-idea)
 
 
 
@@ -23,3 +24,7 @@ UNKNOWN if it is significantly more than 2x harder.
 ## Should I ever set the 2nd TEMP directory to the destination?
 
 **UNKNOWN**: We don't know if Phase 3 and 4's actions are more spinning rust friendly - "go through a big file and fill in the blanks" vs the heavy seek-time dependent actions of Phases 1 and 2.
+
+## Is plotting to a RAM disk a good idea?
+
+_Check you out with all your RAM, fancy._  **Slightly**: on a system where plotting to SSDs took 8-9 hours, a ram disk plot using tmpfs took 7 hours.   But, it doesn't scale.
