@@ -2,6 +2,9 @@ This FAQ is a best guess - I am a humble CHIA farmer asking questions in the key
 
 All answers assume you are on the latest version.
 
+Basics
+- [Something isn't right!](#something-isnt-right)
+
 Messing with Settings
 - [Should I plot anything other than a K32?](#should-i-plot-anything-other-than-a-k32)
 - [Does adding more RAM or Threads to the plot speed it up?](#Does-adding-more-RAM-or-Threads-to-the-plot-speed-it-up)
@@ -12,6 +15,10 @@ Messing with Settings
 
 Good Ideas
 - [How do I plot more faster?](#How-do-I-plot-more-faster)
+
+## Something isn't right!
+
+You need this to tell you port 8444 is open.  Double check.  No joke. https://www.yougetsignal.com/tools/open-ports/
 
 ## Should I plot anything other than a K32?
 
