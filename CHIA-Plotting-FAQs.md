@@ -7,7 +7,7 @@ All answers assume you are on the latest version.
 - [What does the 2nd Temp directory do and when should I use it?](#What-does-the-2nd-Temp-directory-do-and-when-should-I-use-it)
 - [Should I ever set the 2nd TEMP directory to the destination?](#Should-I-ever-set-the-2nd-TEMP-directory-to-the-destination)
 - [Is plotting to a RAM disk a good idea?](#Is-plotting-to-a-RAM-disk-a-good-idea)
-
+- [Should I mess with the other settings like buckets?](#Should-I-mess-with-the-other-settings-like-buckets)
 
 
 ## Should I plot anything other than a K32?
@@ -30,3 +30,7 @@ UNKNOWN if it is significantly more than 2x harder.
 ## Is plotting to a RAM disk a good idea?
 
 _Check you out with all your RAM, fancy._  **Slightly**: on a system where plotting to SSDs took 8-9 hours, a ram disk plot using tmpfs took 7 hours.   But, it doesn't scale.
+
+## Should I mess with the other settings like buckets?
+
+**No.**. There are some minor gains possible, but if anything major was possible (more than 5%), it wouldn't be hidden under "Advanced".  Your time is better spent working with "Plot in Parallel", "Add plot to queue", and Plot in Parallel's Delayed Starts.
