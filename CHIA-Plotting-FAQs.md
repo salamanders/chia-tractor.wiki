@@ -3,7 +3,7 @@ This FAQ is a best guess.  It assumes you are on the latest version.
 - [Should I plot anything other than a K32?](#should-i-plot-anything-other-than-a-k32)
 - [Does adding more RAM or Threads to the plot speed it up?](#Does-adding-more-RAM-or-Threads-to-the-plot-speed-it-up)
 - [What does the 2nd Temp directory do and when should I use it?](#What-does-the-2nd-Temp-directory-do-and-when-should-I-use-it)
-- [Should I ever set the 2nd TEMP directory to the destination?](Should-I-ever-set-the-2nd-TEMP-directory-to-the-destination)
+- [Should I ever set the 2nd TEMP directory to the destination?](#Should-I-ever-set-the-2nd-TEMP-directory-to-the-destination)
 
 
 
