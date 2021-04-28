@@ -2,6 +2,7 @@ This FAQ is a best guess - I am a humble CHIA farmer asking questions in the key
 
 All answers assume you are on the latest version.
 
+Messing with Settings
 - [Should I plot anything other than a K32?](#should-i-plot-anything-other-than-a-k32)
 - [Does adding more RAM or Threads to the plot speed it up?](#Does-adding-more-RAM-or-Threads-to-the-plot-speed-it-up)
 - [What does the 2nd Temp directory do and when should I use it?](#What-does-the-2nd-Temp-directory-do-and-when-should-I-use-it)
@@ -9,6 +10,8 @@ All answers assume you are on the latest version.
 - [Is plotting to a RAM disk a good idea?](#Is-plotting-to-a-RAM-disk-a-good-idea)
 - [Should I mess with the other settings like buckets?](#Should-I-mess-with-the-other-settings-like-buckets)
 
+Good Ideas
+- [How do I plot more faster?](#How-do-I-plot-more-faster)
 
 ## Should I plot anything other than a K32?
 
@@ -34,3 +37,15 @@ _Check you out with all your RAM, fancy._  **Slightly**: on a system where plott
 ## Should I mess with the other settings like buckets?
 
 **No.**. There are some minor gains possible, but if anything major was possible (more than 5%), it wouldn't be hidden under "Advanced".  Your time is better spent working with "Plot in Parallel", "Add plot to queue", and Plot in Parallel's Delayed Starts.
+
+## How do I plot more faster?
+
+Stop thinking about hours/plot, only worry about plots/day.  Let's say you have a 1TB SSD.  Great!  You want to do this three times:
+
+* `Plot Count`: 10
+* `Add Plot To Queue`
+* `Queue Name` = something different for each of the three.  I suggest "Q1", "Q2", "Q3"
+
+Congratulations, you are now plotting in 3x parallel.  "Wait, I picked `Add Plot to Queue`, why is that used for Plotting in Parallel?" Because you did it 3 times. 
+
+Now you are ready to get fancy.  Instead of 3 different queues, try the `Plot in Parallel` option with a 2 hour delay and see what happens.  Have fun!
