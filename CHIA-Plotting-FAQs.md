@@ -24,8 +24,8 @@ Also, some people can run multiple machines plotting and harvesting without issu
 
 ## Should I plot anything other than a K32?
 
-**NO**.  While a K33 wins 2x as often as a K32, it is at least 2x harder to plot, and any halting during plotting hurts 2x more.
-UNKNOWN if it is significantly more than 2x harder.
+**NO**.  While a K33 wins 2x as often as a K32, it is 2x harder to plot, takes up 2x the space, and any halting during plotting hurts 2x more.
+UNKNOWN if it is significantly more than 2x harder.  You should stick with K32s.
 
 ## Does adding more RAM or Threads to the plot speed it up?
 
