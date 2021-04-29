@@ -18,7 +18,7 @@ Good Ideas
 
 ## Something isn't right!
 
-You need this to tell you port `8444` is open.  Double check.  No joke, confirm it at https://www.yougetsignal.com/tools/open-ports/
+You need port `8444` open to the Internet and routed to your machine.  Double check.  No joke, confirm it at https://www.yougetsignal.com/tools/open-ports/
 
 Also, some people can run multiple machines plotting and harvesting without issue, others run into glitches.  So if things are acting strange, you should be very suspect that your computers are fighting over who gets that external port routing.
 
