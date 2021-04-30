@@ -49,7 +49,7 @@ UNKNOWN if it is significantly more than 2x harder.  You should stick with K32s.
 
 ## How do I plot more faster?
 
-Stop thinking about hours/plot, only worry about plots/day.  Let's say you have a 1TB SSD, and got the last 14tb USB3 drive from Best Buy.  Great!  You want to do this three times:
+Stop thinking about hours/plot, only worry about **TB plotted/day**.  Let's say you have a 1TB SSD, and got the last 14tb USB3 drive from Best Buy.  Great!  You want to do this three times:
 
 * `Plot Count`: 7
 * `Add Plot To Queue`
@@ -57,6 +57,6 @@ Stop thinking about hours/plot, only worry about plots/day.  Let's say you have 
 
 Congratulations, you are now plotting in 3x parallel.  "Wait, I picked `Add Plot to Queue`, why is that used for Plotting in Parallel?" Because you did it 3 times. 
 
-Now you are ready to get fancy.  Instead of 3 different queues, try the `Plot in Parallel` option for 21 plots, a 3 hour delay and see what happens.  Presto: staggered plotting, which should be faster because you don't have 3 all doing stage 1 at once.  Pretty soon you will be up all night thinking about better staggering strategies.
+Now you are ready to get fancy.  Instead of 3 different queues, try the `Plot in Parallel` option for 21 plots, a 3 hour delay and see what happens.  Presto: staggered plotting, which should be faster because you don't have 3 all doing stage 1 at once.  _Pretty soon you will be up all night thinking about better staggering strategies._
 
 Have fun!
