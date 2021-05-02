@@ -27,6 +27,10 @@ Also, some people can run multiple machines plotting and harvesting without issu
 **NO**.  While a K33 wins 2x as often as a K32, it is 2x harder to plot, takes up 2x the space, and any halting during plotting hurts 2x more.
 UNKNOWN if it is significantly more than 2x harder.  You should stick with K32s.
 
+As of the [the latest I know about](https://chiadecentral.com/chia-plotting-improvements-in-version-1-04/), you need: 
+* RAM: 3389 GB
+* Temp Space: 256.6 GB
+
 ## Does adding more RAM or Threads to the plot speed it up?
 
 **NO**.  It used to, but as of the latest version, the defaults in the GUI are as fast as you get.  Adding more threads or more RAM has marginal effect.
